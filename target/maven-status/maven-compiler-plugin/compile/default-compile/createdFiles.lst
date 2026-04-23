@@ -1,0 +1,4 @@
+data/UserRepository.class
+business/UserService.class
+presentation/UserUI.class
+data/User.class
